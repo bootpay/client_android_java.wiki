@@ -18,7 +18,7 @@
 * `Method.PHONE`
 * `Method.SELECT`
 
-### Method
+### String
 * `"card"`
 * `"card_simple"`
 * `"bank"`
