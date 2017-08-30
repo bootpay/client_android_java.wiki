@@ -11,15 +11,15 @@ Payment Gateway의 약자로, 인터넷 상에서 금융 기관(은행)과 하�
 
 ## 파라미터
 ### enum
-* `PG.BOOTPAY`
-* `PG.PAYAPP`
+* `PG.BOOTPAY` : `지원예정`
+* `PG.PAYAPP` : `지원예정`
 * `PG.DANAL`
 * `PG.KCP`
 * `PG.INICIS`
 
 ### String
-* `"bootpay"`
-* `"payapp"`
+* `"bootpay"` : `지원예정`
+* `"payapp"` : `지원예정`
 * `"danal"`
 * `"kcp"`
 * `"inicis"`
