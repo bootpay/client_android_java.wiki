@@ -1,7 +1,5 @@
-# Configuration
-
-## Android Studio
-### build.gradle (Project: project name)
+# Android Studio
+## build.gradle (Project: project name)
 ```gradle
 allprojects {
     repositories {
@@ -11,14 +9,14 @@ allprojects {
 }
 ```
 
-### build.gradle (Module: module name)
+## build.gradle (Module: module name)
 ```gradle
 dependencies {
     compile 'com.github.bootpay:client_android_java:1.0.2'
 }
 ```
 
-### manifests.xml
+## manifests.xml
 ```xml
 <uses-permission android:name="android.permission.INTERNET"/>
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
