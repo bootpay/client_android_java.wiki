@@ -9,6 +9,7 @@ Payment Gateway의 약자로, 인터넷 상에서 금융 기관(은행)과 하�
 .setPg(String value)
 ```
 
+## 파라미터
 ### enum
 * `PG.BOOTPAY`
 * `PG.PAYAPP`
