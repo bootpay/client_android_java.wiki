@@ -3,8 +3,22 @@ Payment Gateway의 약자로, 인터넷 상에서 금융 기관(은행)과 하�
 
 ## 사용
 ```java
-setPg(PG value)
+.setPg(PG value)
 ```
 ```java
-setPg(String value)
+.setPg(String value)
 ```
+
+### enum
+* `PG.BOOTPAY`
+* `PG.PAYAPP`
+* `PG.DANAL`
+* `PG.KCP`
+* `PG.INICIS`
+
+### String
+* `"bootpay"`
+* `"payapp"`
+* `"danal"`
+* `"kcp"`
+* `"inicis"`
