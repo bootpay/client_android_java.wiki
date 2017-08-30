@@ -11,20 +11,20 @@
 
 ## 파라미터
 ### Method
-* `Method.CARD`
-* `Method.CARD_SIMPLE`
-* `Method.BANK`
-* `Method.VBANK`
-* `Method.PHONE`
-* `Method.SELECT`
+* `Method.CARD` : 신용카드 ISP 결제(인증)
+* `Method.CARD_SIMPLE` : 신용카드 수기 결제(비인증)
+* `Method.BANK` : 계좌이체
+* `Method.VBANK` : 가상계좌
+* `Method.PHONE` : 휴대폰 소액결제
+* `Method.SELECT` : 결제수단 선택 페이지 호출
 
 ### String
-* `"card"`
-* `"card_simple"`
-* `"bank"`
-* `"vbank"`
-* `"phone"`
-* `""`
+* `"card"` : 신용카드 ISP 결제(인증)
+* `"card_simple"` : 신용카드 수기 결제(비인증)
+* `"bank"` : 계좌이체
+* `"vbank"` : 가상계좌
+* `"phone"` : 휴대폰 소액결제
+* `""` : 결제수단 선택 페이지 호출
 
 # PG별 지원 결제수단
 
