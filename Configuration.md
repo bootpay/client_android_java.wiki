@@ -12,7 +12,7 @@ allprojects {
 ## build.gradle (Module: module name)
 ```gradle
 dependencies {
-    compile 'com.github.bootpay:client_android_java:1.0.2'
+    compile 'com.github.bootpay:client_android_java:1.0.5'
 }
 ```
 
