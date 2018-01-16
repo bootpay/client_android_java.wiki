@@ -4,13 +4,13 @@
 
 ## 사용
 ```java
-.setMethod(Object value)
+.setParams(Object value)
 ```
 ```java
-.setMethod(String value)
+.setParams(String value)
 ```
 ```java
-.setMethod(JSONObject value)
+.setParams(JSONObject value)
 ```
 
 ## 파라미터
