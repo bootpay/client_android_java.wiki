@@ -6,7 +6,7 @@
 ```java
 BootpayAnalytics.init(Context context, String applicationId)
 ```
-* **Analytics를 사용하려면 반드시 초기화해야 합니다.**
+* **Analytics를 사용하려면 반드시 `init`함수를 먼저 호출해야 합니다.**
 * Application을 상속한 클래스에서 호출하는 것으로 설계되었지만, Activity에서 실행해도 무관합니다.
 * ApplicationID는 [부트페이 관리자 페이지](https://admin.bootpay.co.kr/login)에서 확인할 수 있습니다.
 
