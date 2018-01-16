@@ -8,7 +8,7 @@ BootpayAnalytics.init(Context context, String applicationId)
 ```
 Analytics를 사용하려면 반드시 초기화해야합니다. Application을 상속한 클래스에서 호출하는 것으로 설계되었지만, Activity에서 실행해도 무관합니다.
 
-### 로그인
+### 로그인(선택)
 ```java
 BootpayAnalytics.login(String id)
 ```
@@ -23,7 +23,7 @@ BootpayAnalytics.login(
     String area)
 ```
 
-### 페이지 전환
+### 페이지 전환(선택)
 ```java
 BootpayAnalytics.login(
     String url,
