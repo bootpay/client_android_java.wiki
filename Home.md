@@ -3,6 +3,10 @@
 ![](https://github.com/bootpay/client_android_java/blob/master/capture/sample_bootpay00.jpeg)
 
 ```java
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
         // 해당 프로젝트(안드로이드)의 application id 값을 설정합니다. 통계를 위해 꼭 필요합니다.
         BootpayAnalytics.init(this, "59a7e647396fa64fcad4a8c2");
 
