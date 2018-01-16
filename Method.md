@@ -28,39 +28,19 @@
 # PG별 지원 결제수단
 
 ## 다날
-### PC
-* `card`
-* `vbank`
-* `phone`
-### Mobile
 * `card`
 * `vbank`
 * `phone`
 
 ## KCP
-### PC
-* `card`
-* `bank`
-* `vbank`
-* `phone`
-### Mobile
 * `card`
 * `phone`
 
 ## 이니시스
-### PC
-* `card`
-* `bank`
-* `vbank`
-* `phone`
-### Mobile
 * `card`
 * `bank`
 * `vbank`
 * `phone`
 
 ## LG U+
-### PC
-* `지원예정`
-### Mobile
 * `지원예정`
