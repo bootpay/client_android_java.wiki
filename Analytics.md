@@ -10,7 +10,7 @@ BootpayAnalytics.init(Context context, String applicationId)
 * ApplicationID는 [부트페이 관리자 페이지](https://admin.bootpay.co.kr/login)에서 확인할 수 있습니다.
 
 ## 로그인(선택)
-사용자의 로그인 정보를 수집
+사용자의 로그인 정보를 수집하기 위한 함수입니다. 수집할 정보만 선택해서 값을 전달하면 됩니다.
 ```java
 BootpayAnalytics.login(String id)
 ```
@@ -26,8 +26,9 @@ BootpayAnalytics.login(
 ```
 
 ## 페이지 전환(선택)
+사용자의 페이지 전환 동선 추적을 위한 함수입니다. 수집할 정보만 선택해서 값을 전달하면 됩니다.
 ```java
-BootpayAnalytics.login(
+BootpayAnalytics.start(
     String url,
     String page_type,
     String imageUrl,
