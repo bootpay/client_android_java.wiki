@@ -8,7 +8,7 @@
 ```java
 .onCancel(CancelListener cancel)
 ```
-> 구현체
+### 구현체
 ```java
 interface CancelListener {
     void onCancel(String s);
@@ -20,7 +20,7 @@ interface CancelListener {
 ```java
 .onError(ErrorListener error)
 ```
-> 구현체
+### 구현체
 ```java
 interface ErrorListener {
     void onError(String s)
@@ -32,7 +32,7 @@ interface ErrorListener {
 ```java
 .onConfirm(ConfirmListener confirm)
 ```
-> 구현체
+### 구현체
 ```java
 interface ConfirmListener {
     void onConfirm(String s)
@@ -44,7 +44,7 @@ interface ConfirmListener {
 ```java
 .onDone(DoneListener done)
 ```
-> 구현체
+### 구현체
 ```java
 interface ConfirmListener {
     void onDone(String s)
