@@ -1,3 +1,9 @@
+## manifests.xml
+```xml
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+```
+
 ## build.gradle (Project: project name)
 ```gradle
 allprojects {
