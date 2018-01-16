@@ -1,4 +1,3 @@
-# Android Studio
 ## build.gradle (Project: project name)
 ```gradle
 allprojects {
