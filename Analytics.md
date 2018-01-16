@@ -2,8 +2,33 @@
 
 ## 사용
 
-### 최초 실행시
+### 최초 실행(필수)
 ```java
 BootpayAnalytics.init(Context context, String applicationId)
 ```
-Application을 상속한 클래스에서 호출하는 것으로 설계되었지만, Activity에서 실행해도 무관합니다.
+Analytics를 사용하려면 반드시 초기화해야합니다. Application을 상속한 클래스에서 호출하는 것으로 설계되었지만, Activity에서 실행해도 무관합니다.
+
+### 로그인
+```java
+BootpayAnalytics.login(String id)
+```
+```java
+BootpayAnalytics.login(
+    String id,
+    String email,
+    String userName,
+    String gender,
+    String birth,
+    String phone,
+    String area)
+```
+
+### 페이지 전환
+```java
+BootpayAnalytics.login(
+    String url,
+    String page_type,
+    String imageUrl,
+    String itemUnique,
+    String itemName)
+```
