@@ -3,6 +3,7 @@
 ## 사용
 
 ### 최초 실행(필수)
+데이터 전송과 내부 DB의 접근을 위한 초기화 과정이 필요하기 때문에 Analytics 사용을 위해서는 최초로 호출되어야 하는 함수입니다.
 ```java
 BootpayAnalytics.init(Context context, String applicationId)
 ```
@@ -11,6 +12,7 @@ BootpayAnalytics.init(Context context, String applicationId)
 * ApplicationID는 [부트페이 관리자 페이지](https://admin.bootpay.co.kr/login)에서 확인할 수 있습니다.
 
 ### 로그인(선택)
+사용자의 로그인 정보를 수집
 ```java
 BootpayAnalytics.login(String id)
 ```
