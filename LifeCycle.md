@@ -11,7 +11,7 @@
 ### 구현체
 ```java
 interface CancelListener {
-    void onCancel(String s);
+    void onCancel(String cancelData);
 }
 ```
 
@@ -23,7 +23,7 @@ interface CancelListener {
 ### 구현체
 ```java
 interface ErrorListener {
-    void onError(String s)
+    void onError(String errorData)
 }
 ```
 
@@ -35,7 +35,7 @@ interface ErrorListener {
 ### 구현체
 ```java
 interface ConfirmListener {
-    void onConfirm(String s)
+    void onConfirm(String confirmData)
 }
 ```
 
@@ -46,7 +46,7 @@ interface ConfirmListener {
 ```
 ### 구현체
 ```java
-interface ConfirmListener {
-    void onDone(String s)
+interface DoneListener {
+    void onDone(String doneData)
 }
 ```
