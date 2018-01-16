@@ -2,7 +2,7 @@
 ```gradle
 allprojects {
     repositories {
-        ...
+        ..
         maven { url "https://jitpack.io" }
     }
 }
@@ -11,7 +11,7 @@ allprojects {
 ## build.gradle (Module: module name)
 ```gradle
 dependencies {
-    ...
+    ..
     compile 'com.github.bootpay:client_android_java:1.0.9'
 }
 ```
