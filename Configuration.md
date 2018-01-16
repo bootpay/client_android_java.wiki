@@ -15,9 +15,3 @@ dependencies {
     compile 'com.github.bootpay:client_android_java:1.0.9'
 }
 ```
-
-## manifests.xml
-```xml
-<uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-```
