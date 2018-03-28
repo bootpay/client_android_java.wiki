@@ -18,6 +18,6 @@ allprojects {
 ## build.gradle (Module: module name)
 ```gradle
 dependencies {
-    implementation 'com.github.bootpay:client_android_java:1.0.9'
+    implementation 'com.github.bootpay:client_android_java:1.1.3'
 }
 ```
